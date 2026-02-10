@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="PL">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        form
+        {
+            
+            
+        }
+       body {
+    display: flex;
+    justify-content: center; 
+    gap: 50px;
+    margin-top: 50px;
+}   
+        table
+        {
+            border: solid black 2px;
+            text-align: center;
+            
+        }
+        div
+        {
+            
+        }
+    </style>
+
+    <script>
+        function Odkryj() {
+            
+            let wybrany = document.querySelector('input[name="dlugosc"]:checked');
+
+            if (wybrany) {
+                let cena = parseInt(wybrany.value); 
+                let promocja = cena - 10;
+                document.getElementById("wynik").innerHTML = "Cena promocyjna: " + promocja + " zł";
+            } else {
+                document.getElementById("wynik").innerHTML = "Proszę wybrać długość włosów!";
+            }
+        } 
+    </script>
+
+    </script>
+</head>
+
+<body>
+<div>
+    <form action="">
+        <h3>Promocja!</h3>
+        <input type="radio" name="dlugosc" id="kr" value="25"> Krótkie <br><br>
+        <input type="radio" name="dlugosc" id="sr" value="30"> Średnie <br><br>
+        <input type="radio" name="dlugosc" id="pd" value="40"> Półdługie <br><br>
+        <input type="radio" name="dlugosc" id="dl" value="50"> Długie <br><br>
+        
+        <input type="button" value="Odkryj Promocję" onclick="Odkryj()">
+    </form>
+</div>
+<div>
+<table>
+    <tr>
+        <th>Długość włosów</th>
+        <th>Cena</th>
+    </tr>
+    <tr>
+        <td>Krótkie</td>
+        <td>25</td>
+    </tr>
+    <tr>
+        <td>Średnie</td>
+        <td>30</td>
+    </tr>
+    <tr>
+        <td>Półdługie</td>
+        <td>40</td>
+    </tr>
+    <tr>
+        <td>Długie</td>
+        <td>50</td>
+    </tr>
+</table>
+</div>
+<div id="wynik">
+    <p></p>
+</div>
+
+
+    
+</body>
+</html>
